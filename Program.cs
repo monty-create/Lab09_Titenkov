@@ -1,6 +1,5 @@
 ﻿using System;
 
-// Шаг 1. От while к for
 int totalExercises = 8;
 
 for (int number = totalExercises; number >= 1; number--)
@@ -11,14 +10,12 @@ for (int number = totalExercises; number >= 1; number--)
 Console.WriteLine("Домашнее задание готово");
 
 
-// Шаг 2. Шаг цикла
 for (int room = 5; room <= 50; room += 5)
 {
     Console.WriteLine($"Кабинет {room}");
 }
 
 
-// Шаг 3. Вложенные циклы
 int totalWeeks = 3;
 
 for (int week = 1; week <= totalWeeks; week++)
@@ -31,8 +28,6 @@ for (int week = 1; week <= totalWeeks; week++)
     Console.WriteLine("^_^");
 }
 
-
-// Шаг 4. break и continue
 int skipped = 0;
 
 for (int ticket = 1; ticket <= 30; ticket++)
@@ -49,7 +44,6 @@ for (int ticket = 1; ticket <= 30; ticket++)
 }
 
 
-// Шаг 5. Знакомство с бесконечным for
 for (; ; )
 {
     Console.Write("Введите код группы (для выхода — «выход»): ");
